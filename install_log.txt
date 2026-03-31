@@ -1,0 +1,267 @@
+[INFO] Starting script at 15-Dec-25 11:48:40.50 
+[INFO] Starting script at 15-Dec-25 11:50:21.91 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 15-Dec-25 12:31:48.36 
+[INFO] Starting script at 15-Dec-25 13:29:59.68 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 12:38:53.20 
+[INFO] Starting script at 18-Dec-25 12:45:58.83 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 15:46:48.94 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 16:03:37.67 
+[INFO] Starting script at 18-Dec-25 16:11:17.86 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 16:31:04.63 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 16:40:23.81 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 16:54:25.70 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 17:09:32.40 
+[INFO] Starting script at 18-Dec-25 17:10:18.02 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 17:21:08.33 
+[INFO] Starting script at 18-Dec-25 17:21:44.44 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Dec-25 17:31:05.33 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 30-Dec-25 16:03:02.85 
+[INFO] Starting script at 30-Dec-25 16:04:19.85 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 07-Jan-26 14:40:43.62 
+[INFO] Starting script at 07-Jan-26 14:45:40.61 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 07-Jan-26 15:36:33.74 
+[INFO] Starting script at 07-Jan-26 15:37:49.45 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 08-Jan-26 14:38:21.04 
+[INFO] Starting script at 08-Jan-26 14:40:37.80 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 08-Jan-26 15:26:48.99 
+[INFO] Starting script at 08-Jan-26 15:28:28.44 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 08-Jan-26 16:09:34.77 
+[INFO] Starting script at 08-Jan-26 16:16:45.91 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 08-Jan-26 16:21:47.53 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 08-Jan-26 16:36:17.32 
+[INFO] Starting script at 08-Jan-26 16:41:12.65 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 12-Jan-26 16:59:22.24 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 12-Jan-26 17:08:35.65 
+[INFO] Starting script at 12-Jan-26 17:09:33.15 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 16-Jan-26  9:54:02.86 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26  9:57:07.68 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26  9:58:38.68 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:00:43.01 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:02:10.64 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:03:39.14 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:10:55.00 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:13:33.89 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 10:17:03.73 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+[INFO] Starting script at 16-Jan-26 13:41:50.29 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 16-Jan-26 19:34:38.70 
+[INFO] Starting script at 16-Jan-26 19:35:26.70 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 20-Jan-26 12:46:00.15 
+[INFO] Starting script at 20-Jan-26 12:50:42.55 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 20-Jan-26 15:41:52.40 
+[INFO] Starting script at 20-Jan-26 15:42:46.83 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 20-Jan-26 15:46:25.90 
+[INFO] Starting script at 20-Jan-26 15:48:00.97 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 15:07:45.82 
+[INFO] Starting script at 21-Jan-26 15:16:33.29 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 15:39:04.51 
+[INFO] Starting script at 21-Jan-26 15:45:50.52 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 15:54:25.68 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 16:08:52.75 
+[INFO] Starting script at 21-Jan-26 16:09:44.66 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 16:24:47.97 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 16:29:13.59 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 17:02:53.50 
+[INFO] Starting script at 21-Jan-26 17:04:51.51 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 21-Jan-26 17:19:34.61 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 22-Jan-26 13:30:30.36 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 22-Jan-26 13:45:21.19 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 22-Jan-26 13:49:49.99 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 22-Jan-26 14:15:37.63 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 18-Feb-26 15:59:49.60 
+[INFO] Starting script at 18-Feb-26 16:04:20.78 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_release_1.0-signed.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 26-Feb-26 17:20:28.39 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+[INFO] Starting script at 26-Feb-26 17:20:37.28 
+[INFO] Starting script at 26-Feb-26 17:22:57.15 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.1.0.apk 
+[INFO] Starting script at 26-Feb-26 17:27:46.13 
+[ERROR] Failed to uninstall Alexa packages. See logs for details. 
+Enforcing
+Installing alexa-auto-app_debug_1.1.0.apk 
+Installing met_enforced-signed.apk  
+[INFO] Starting script at 27-Feb-26 10:48:05.03 
